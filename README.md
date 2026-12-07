@@ -1,9 +1,16 @@
-# Atenção:
+> [!WARNING]
+> ## ⚠️ Fim de suporte
+>
+> **Este módulo para Prestashop 1.7 deixará de ser suportado a partir de 1 de janeiro de 2027.**
+>
+> Após 31 de dezembro de 2026:
+> - Não serão lançadas novas atualizações nem correções de bugs.
+> - Não serão disponibilizados patches de segurança.
+> - Não será prestado suporte técnico.
+>
+> Recomendamos que atualize a sua loja para o Prestashop 8 e que utilize o [módulo de pagamento Ifthenpay para Prestashop 8 ou 9](https://github.com/ifthenpay/prestashop8).
 
-## Este módulo é apenas compatível com Prestashop 1.7. Para Prestashop 8.0 e superior, por favor use o [módulo de pagamento Prestashop 8.0 Ifthenpay](https://github.com/ifthenpay/prestashop8)
-
-</br>
-</br>
+<br>
 
 ## Versões Deprecadas
 
